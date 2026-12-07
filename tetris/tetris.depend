@@ -1,0 +1,34 @@
+# depslib dependency file v1.0
+1640245457 source:c:\c++\이시후\tetris\main.cpp
+	"tetris.t.h"
+
+1638429070 c:\c++\이시후\tetris\tetris.t.h
+	<stdio.h>
+	<stdlib.h>
+	<conio.h>
+	<time.h>
+	<windows.h>
+	<iostream>
+
+1641709788 source:e:\tetris\main.cpp
+	"tetris.t.h"
+
+1638429072 e:\tetris\tetris.t.h
+	<stdio.h>
+	<stdlib.h>
+	<conio.h>
+	<time.h>
+	<windows.h>
+	<iostream>
+
+1649670379 source:c:\c++\tetris\main.cpp
+	"tetris.t.h"
+
+1638429072 c:\c++\tetris\tetris.t.h
+	<stdio.h>
+	<stdlib.h>
+	<conio.h>
+	<time.h>
+	<windows.h>
+	<iostream>
+
